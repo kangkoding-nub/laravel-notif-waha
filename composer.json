@@ -1,8 +1,8 @@
 {
-    "name": "kangkoding/waha-laravel-notification",
-    "description": "WAHA Notifications channel for Laravel 11 and Above",
+    "name": "kangkoding/laravel-notif-waha",
+    "description": "WAHA Notifications channel untuk laravel versi 12",
     "keywords": ["laravel", "notifications", "waha"],
-    "homepage": "https://github.com/kangkoding-nub/waha-laravel-notification",
+    "homepage": "https://github.com/kangkoding-nub/laravel-notif-waha",
     "license": "MIT",
     "authors": [
         {
